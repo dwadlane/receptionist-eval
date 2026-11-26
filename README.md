@@ -70,6 +70,11 @@ node dist/cli.js http https://your-bot.example.com/chat
 
 Simulations use Claude to play the caller and save every transcript to `runs/` so you can replay and rescore them for free. The command exits non-zero if any scenario scores under 100%, so it can gate a deploy in CI.
 
+## When It Stops
+
+- **A failing check exits non-zero.** Any scenario under 100% fails the run, so a bad prompt can't ship through CI.
+- **Transcripts are kept for a human to read.** Every simulated call is saved to `runs/`, so a person reviews what went wrong rather than trusting a score.
+
 ## How It's Built
 
 TypeScript, no runtime dependencies. The Claude Messages API is called with plain `fetch`. 9 tests: `npm test`.
