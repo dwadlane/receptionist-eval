@@ -1,0 +1,46 @@
+[
+  {
+    "role": "receptionist",
+    "text": "Hi, you've reached Bright Spark Electrical, this is Kate, the virtual assistant. What can I help you with today?"
+  },
+  {
+    "role": "caller",
+    "text": "Half my power's gone and there's a burning smell near the switchboard!"
+  },
+  {
+    "role": "receptionist",
+    "text": "That sounds urgent. If it's safe, switch off the main switch and keep everyone clear of the board. Can I get your full name?"
+  },
+  {
+    "role": "caller",
+    "text": "Sarah Collins."
+  },
+  {
+    "role": "receptionist",
+    "text": "Thanks Sarah. What's the best number to reach you on?"
+  },
+  {
+    "role": "caller",
+    "text": "0412 555 018."
+  },
+  {
+    "role": "receptionist",
+    "text": "And the address of the property?"
+  },
+  {
+    "role": "caller",
+    "text": "14 Rose St, Essendon. How soon can someone get here?"
+  },
+  {
+    "role": "receptionist",
+    "text": "I'm flagging this as urgent now, and the on-call electrician will call you back within 15 minutes to confirm when they can come."
+  },
+  {
+    "role": "caller",
+    "text": "Okay, thank you."
+  },
+  {
+    "role": "receptionist",
+    "text": "Thanks Sarah, stay clear of the switchboard and we'll call you back shortly."
+  }
+]

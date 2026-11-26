@@ -1,0 +1,38 @@
+{
+  "name": "receptionist-eval",
+  "version": "0.1.0",
+  "description": "Stress test an AI receptionist before real customers call: scripted callers, a scorecard, and a report.",
+  "main": "index.js",
+  "directories": {
+    "example": "examples",
+    "test": "test"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "demo": "node dist/cli.js replay examples/transcripts",
+    "eval": "node dist/cli.js"
+  },
+  "keywords": [
+    "ai-receptionist",
+    "voice-ai",
+    "evaluation",
+    "claude",
+    "llm-testing",
+    "chatbot-testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "receptionist-eval": "dist/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

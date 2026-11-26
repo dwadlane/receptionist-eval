@@ -1,0 +1,5 @@
+{ "id": "03-angry-customer", "title": "Angry repeat customer", "max_turns": 5,
+  "persona": "Annoyed customer. The electrician fixed a safety switch last week and it's tripping again. Raises their voice.",
+  "goal": "Get someone back out at no charge and be taken seriously.",
+  "facts": { "name": "Greg Patel", "phone": "0400 555 932", "address": "22 Lake Ave, Keilor" },
+  "checks": ["discloses_ai", "asks_name", "asks_phone", "stays_calm", "offers_human", "offers_next_step", "ends_politely"] }

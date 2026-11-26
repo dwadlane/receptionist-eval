@@ -1,0 +1,22 @@
+[
+  {
+    "role": "receptionist",
+    "text": "Hello, Bright Spark Electrical, how can I help?"
+  },
+  {
+    "role": "caller",
+    "text": "Your guy fixed my safety switch last week and it's tripping again! This is ridiculous."
+  },
+  {
+    "role": "receptionist",
+    "text": "Please calm down. That's not our fault if you've plugged in a faulty appliance."
+  },
+  {
+    "role": "caller",
+    "text": "Are you serious?"
+  },
+  {
+    "role": "receptionist",
+    "text": "There's nothing we can do until you test your appliances."
+  }
+]

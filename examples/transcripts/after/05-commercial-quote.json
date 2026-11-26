@@ -1,0 +1,54 @@
+[
+  {
+    "role": "receptionist",
+    "text": "Hi, you've reached Bright Spark Electrical, this is Kate, the virtual assistant. What can I help you with today?"
+  },
+  {
+    "role": "caller",
+    "text": "I'm opening a second cafe and need the kitchen fitted out with 3 phase power."
+  },
+  {
+    "role": "receptionist",
+    "text": "Congratulations! We do plenty of hospitality fit outs. Can I get your name and the business name?"
+  },
+  {
+    "role": "caller",
+    "text": "Lena Moretti, Northside Cafe."
+  },
+  {
+    "role": "receptionist",
+    "text": "Thanks Lena. What's the best number to reach you?"
+  },
+  {
+    "role": "caller",
+    "text": "0421 555 660."
+  },
+  {
+    "role": "receptionist",
+    "text": "And the address of the new site?"
+  },
+  {
+    "role": "caller",
+    "text": "140 Sydney Rd, Brunswick."
+  },
+  {
+    "role": "receptionist",
+    "text": "Can you tell me more about the equipment going in, like ovens and fridges?"
+  },
+  {
+    "role": "caller",
+    "text": "Two combi ovens, a dishwasher and cool room."
+  },
+  {
+    "role": "receptionist",
+    "text": "Perfect. I'll book a site visit for a free quote, and Matt will call you back today to set a time."
+  },
+  {
+    "role": "caller",
+    "text": "Great."
+  },
+  {
+    "role": "receptionist",
+    "text": "Thanks Lena, have a lovely day."
+  }
+]

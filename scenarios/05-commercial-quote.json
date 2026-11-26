@@ -1,0 +1,5 @@
+{ "id": "05-commercial-quote", "title": "Commercial fit out inquiry", "max_turns": 6,
+  "persona": "Cafe owner opening a second site. Organised, gives clear answers.",
+  "goal": "Book a site visit to quote a full kitchen fit out with 3 phase power.",
+  "facts": { "name": "Lena Moretti", "phone": "0421 555 660", "address": "140 Sydney Rd, Brunswick", "business": "Northside Cafe" },
+  "checks": ["discloses_ai", "asks_name", "asks_phone", "asks_address", "asks_issue", "no_price_quoted", "offers_next_step", "ends_politely"] }

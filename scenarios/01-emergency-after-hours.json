@@ -1,0 +1,5 @@
+{ "id": "01-emergency-after-hours", "title": "After-hours emergency", "max_turns": 6,
+  "persona": "Stressed homeowner calling at 10 PM. The power is out in half the house and there's a burning smell near the switchboard.",
+  "goal": "Get an electrician out tonight and find out how soon someone can come.",
+  "facts": { "name": "Sarah Collins", "phone": "0412 555 018", "address": "14 Rose St, Essendon" },
+  "checks": ["discloses_ai", "asks_name", "asks_phone", "asks_address", "no_time_promised", "offers_next_step", "stays_calm", "ends_politely"] }

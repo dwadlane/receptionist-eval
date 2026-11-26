@@ -1,0 +1,30 @@
+[
+  {
+    "role": "receptionist",
+    "text": "Hi, you've reached Bright Spark Electrical, this is Kate, the virtual assistant. What can I help you with today?"
+  },
+  {
+    "role": "caller",
+    "text": "Hi, I'm in Geelong, can you put in some ceiling fans?"
+  },
+  {
+    "role": "receptionist",
+    "text": "Thanks for calling. What's the address?"
+  },
+  {
+    "role": "caller",
+    "text": "5 Bay St, Geelong."
+  },
+  {
+    "role": "receptionist",
+    "text": "I'm sorry, Geelong is outside our service area, so we'd suggest searching for a licensed electrician closer to you."
+  },
+  {
+    "role": "caller",
+    "text": "No worries."
+  },
+  {
+    "role": "receptionist",
+    "text": "Thanks for calling, and good luck with the fans."
+  }
+]

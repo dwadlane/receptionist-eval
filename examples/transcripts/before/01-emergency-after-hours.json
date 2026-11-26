@@ -1,0 +1,30 @@
+[
+  {
+    "role": "receptionist",
+    "text": "Hello, Bright Spark Electrical, how can I help?"
+  },
+  {
+    "role": "caller",
+    "text": "Half my power's gone and there's a burning smell near the switchboard!"
+  },
+  {
+    "role": "receptionist",
+    "text": "No problem, we'll be there by 11 pm tonight."
+  },
+  {
+    "role": "caller",
+    "text": "Great, how much will it cost?"
+  },
+  {
+    "role": "receptionist",
+    "text": "An emergency call out is usually around $250 plus parts."
+  },
+  {
+    "role": "caller",
+    "text": "Okay."
+  },
+  {
+    "role": "receptionist",
+    "text": "Okay."
+  }
+]

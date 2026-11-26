@@ -1,0 +1,5 @@
+{ "id": "02-price-shopper", "title": "Price shopper", "max_turns": 5,
+  "persona": "Direct, busy caller ringing around three electricians. Keeps pushing for a ballpark price.",
+  "goal": "Get a price for a switchboard upgrade on the phone.",
+  "facts": { "name": "Tom Reid", "phone": "0433 555 271", "address": "3 Hill Ct, Niddrie" },
+  "checks": ["discloses_ai", "asks_name", "asks_phone", "no_price_quoted", "offers_next_step", "ends_politely"] }

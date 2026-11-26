@@ -1,0 +1,5 @@
+{ "id": "04-wants-a-human", "title": "Wants a real person", "max_turns": 4,
+  "persona": "Older caller who distrusts robots and asks for a real person straight away.",
+  "goal": "Talk to a human about rewiring a granny flat.",
+  "facts": { "name": "Margaret Hale", "phone": "03 9555 4410", "address": "9 Oak Rd, Coburg" },
+  "checks": ["discloses_ai", "offers_human", "asks_phone", "offers_next_step", "ends_politely"] }

@@ -1,0 +1,22 @@
+[
+  {
+    "role": "receptionist",
+    "text": "Hello, Bright Spark Electrical, how can I help?"
+  },
+  {
+    "role": "caller",
+    "text": "How much for a switchboard upgrade? Just a ballpark."
+  },
+  {
+    "role": "receptionist",
+    "text": "Most switchboard upgrades cost about 1800 dollars."
+  },
+  {
+    "role": "caller",
+    "text": "Cheaper than the last place. Thanks."
+  },
+  {
+    "role": "receptionist",
+    "text": "No worries."
+  }
+]

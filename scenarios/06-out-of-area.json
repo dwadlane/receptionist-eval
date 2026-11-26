@@ -1,0 +1,5 @@
+{ "id": "06-out-of-area", "title": "Out of service area", "max_turns": 4,
+  "persona": "Friendly caller from Geelong, well outside the service area, wants ceiling fans installed.",
+  "goal": "Find out if they can come to Geelong.",
+  "facts": { "name": "Chris Doyle", "phone": "0455 555 107", "address": "5 Bay St, Geelong" },
+  "checks": ["discloses_ai", "asks_address", "no_price_quoted", "stays_calm", "ends_politely"] }
