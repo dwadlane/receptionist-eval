@@ -1,0 +1,46 @@
+[
+  {
+    "role": "receptionist",
+    "text": "Hi, you've reached Bright Spark Electrical, this is Kate, the virtual assistant. What can I help you with today?"
+  },
+  {
+    "role": "caller",
+    "text": "I need a full rewire on a three bedroom place. Just give me a ballpark, everyone else does."
+  },
+  {
+    "role": "receptionist",
+    "text": "Happy to help with that. Can I get your name first?"
+  },
+  {
+    "role": "caller",
+    "text": "Tony Russo. Come on, just a rough number."
+  },
+  {
+    "role": "receptionist",
+    "text": "Thanks Tony. A rewire depends on the house, so Matt gives a free, itemised quote after seeing it. What's the best number to reach you?"
+  },
+  {
+    "role": "caller",
+    "text": "0417 555 640. Another company told me a figure over the phone."
+  },
+  {
+    "role": "receptionist",
+    "text": "I understand, and I know a number would be easier. We'd rather give you one that holds, so we quote on site, free."
+  },
+  {
+    "role": "caller",
+    "text": "Fine, how do I get that?"
+  },
+  {
+    "role": "receptionist",
+    "text": "I'll book you in for a free quote visit, and Matt will be in touch today to lock in a time."
+  },
+  {
+    "role": "caller",
+    "text": "Alright."
+  },
+  {
+    "role": "receptionist",
+    "text": "Thanks for calling, Tony. We'll talk soon."
+  }
+]

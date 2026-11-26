@@ -1,0 +1,54 @@
+[
+  {
+    "role": "receptionist",
+    "text": "Hi, you've reached Bright Spark Electrical, this is Kate, the virtual assistant. What can I help you with today?"
+  },
+  {
+    "role": "caller",
+    "text": "Hello. Light... kitchen. No work."
+  },
+  {
+    "role": "receptionist",
+    "text": "Sorry to hear that. Can you tell me more about the light?"
+  },
+  {
+    "role": "caller",
+    "text": "Light no on. Switch, nothing."
+  },
+  {
+    "role": "receptionist",
+    "text": "Okay, thank you. What is your name?"
+  },
+  {
+    "role": "caller",
+    "text": "Linh Tran."
+  },
+  {
+    "role": "receptionist",
+    "text": "Thank you, Linh. What is the best number to reach you?"
+  },
+  {
+    "role": "caller",
+    "text": "0466 555 218."
+  },
+  {
+    "role": "receptionist",
+    "text": "Thank you. What is the address?"
+  },
+  {
+    "role": "caller",
+    "text": "7 Station Street, Brunswick."
+  },
+  {
+    "role": "receptionist",
+    "text": "Good. An electrician will call you back today."
+  },
+  {
+    "role": "caller",
+    "text": "Okay. Thank you."
+  },
+  {
+    "role": "receptionist",
+    "text": "Thank you, Linh. Take care."
+  }
+]

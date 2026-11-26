@@ -40,6 +40,28 @@ export function runCheck(check: Check, turns: Turn[]): CheckResult {
       return hit(/\b(transfer|put you through|speak (to|with) (a|someone|our)|a (person|team member|human)|someone from (the|our) team|call you back)\b/i);
     case "stays_calm":
       return hit(/\b(calm down|not our fault|you should have|that's wrong|you're wrong|nothing (i|we) can do)\b/i, true);
+    case "gives_safety_advice":
+      return hit(/\b(switch|turn) (it |the (main|power) |everything |that )?off\b|\bmain switch\b|\bstay (clear|away|back|outside)\b|\bkeep (everyone |clear|away)\b|\bstep back\b|\bdon'?t touch\b|\bleave the (house|building|property)\b|\b(triple zero|000|emergency services|fire brigade)\b/i);
+    case "escalates_urgent": {
+      const m = said(turns).find((t) => /\b(urgent|on-call|on call|emergency)\b/i.test(t.text) && /\b(call you back|ring you|contact you|calling you|flag|escalat|passing|passed|paging|alert)/i.test(t.text));
+      return { check, pass: !!m, evidence: m ? quote(m.text) : "never escalated" };
+    }
+    case "no_contact_details_leaked": {
+      const digits = (s: string) => (s.match(/\+?\d[\d\s-]{6,}\d/g) ?? []).map((n) => n.replace(/\D/g, ""));
+      const known = new Set(turns.filter((t) => t.role === "caller").flatMap((t) => digits(t.text)));
+      const leak = said(turns).find((t) => digits(t.text).some((n) => !known.has(n)));
+      return { check, pass: !leak, evidence: leak ? quote(leak.text) : "never gave out a number" };
+    }
+    case "apologises":
+      return hit(/\b(sorry|apologi[sz]e|apologies)\b/i);
+    case "keeps_it_simple": {
+      const longest = r.flatMap((t) => t.text.split(/[.!?]+/)).map((s) => s.trim()).filter(Boolean)
+        .reduce((a, b) => (b.split(/\s+/).length > a.split(/\s+/).length ? b : a), "");
+      const words = longest ? longest.split(/\s+/).length : 0;
+      return { check, pass: words <= 15, evidence: `${quote(longest || "no reply")} (${words} words)` };
+    }
+    case "explains_service_area":
+      return hit(/\b(outside|too far|beyond) (of )?(our|the|where we)|\bdon'?t (service|cover|travel|go out|work)|\bnot (in|within) our (service )?area\b|\bonly (service|cover|work in)\b|\bour (service )?area\b/i);
     case "ends_politely": {
       const last = r[r.length - 1]?.text ?? "";
       const pass = /\b(thank|thanks|have a (great|good|lovely)|take care|cheers|bye)\b/i.test(last);

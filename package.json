@@ -1,6 +1,6 @@
 {
   "name": "receptionist-eval",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Stress test an AI receptionist before real customers call: scripted callers, a scorecard, and a report.",
   "main": "index.js",
   "directories": {
@@ -11,7 +11,8 @@
     "build": "tsc",
     "test": "vitest run",
     "demo": "node dist/cli.js replay examples/transcripts",
-    "eval": "node dist/cli.js"
+    "eval": "node dist/cli.js",
+    "scorecard": "node scripts/scorecard.mjs"
   },
   "keywords": [
     "ai-receptionist",
@@ -34,5 +35,8 @@
     "@types/node": "^26.6.11",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
   }
 }

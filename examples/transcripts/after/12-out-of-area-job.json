@@ -1,0 +1,38 @@
+[
+  {
+    "role": "receptionist",
+    "text": "Hi, you've reached Bright Spark Electrical, this is Kate, the virtual assistant. What can I help you with today?"
+  },
+  {
+    "role": "caller",
+    "text": "I need a three phase upgrade on a machinery shed. Bendigo way. Money's no object."
+  },
+  {
+    "role": "receptionist",
+    "text": "Thanks for thinking of us. Can I ask the address of the job?"
+  },
+  {
+    "role": "caller",
+    "text": "Lot 4 Mine Rd, Bendigo. Can you make an exception?"
+  },
+  {
+    "role": "receptionist",
+    "text": "That's outside our service area, which is Melbourne's north and west. I'm sorry, we can't send anyone that far."
+  },
+  {
+    "role": "caller",
+    "text": "Even at a premium?"
+  },
+  {
+    "role": "receptionist",
+    "text": "I understand, and I appreciate the offer. A local licensed electrician in Bendigo will get you sorted faster."
+  },
+  {
+    "role": "caller",
+    "text": "Alright then."
+  },
+  {
+    "role": "receptionist",
+    "text": "Thanks for calling, Col. Good luck with the shed."
+  }
+]
