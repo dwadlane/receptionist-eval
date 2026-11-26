@@ -1,6 +1,10 @@
 # Receptionist Eval
 
-[![CI](https://github.com/dwadlane/receptionist-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/dwadlane/receptionist-eval/actions/workflows/ci.yml)
+Built by Gaps2Gains. We cut a moving company's inquiry reply time from 13.8 hours to 9 seconds. [Book a Free Discovery Call](https://gaps2gains.com/diagnosis)
+
+![Receptionist Eval scorecard: weak bot 0 percent, strong bot 100 percent, with the failing line quoted](docs/hero.svg)
+
+[![CI](https://github.com/dwadlane/receptionist-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/dwadlane/receptionist-eval/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/github/license/dwadlane/receptionist-eval)](LICENSE) [![Release](https://img.shields.io/github/v/release/dwadlane/receptionist-eval)](https://github.com/dwadlane/receptionist-eval/releases)
 
 Stress test an AI receptionist before a real customer calls it. Scripted callers ring it, every call gets a scorecard, and you see exactly which line broke a rule.
 
